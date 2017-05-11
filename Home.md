@@ -1,3 +1,8 @@
+### Installing the package
+
+The package can be installed from PyPI:  
+`pip install wedo2`
+
 ### Connecting to WeDo 2.0
 
 `from wedo2.smarthub import Smarthub`  
