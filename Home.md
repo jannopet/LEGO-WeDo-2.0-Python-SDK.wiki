@@ -24,3 +24,5 @@ Stop piezo tone player: `hub.stop_playing()`
 
 ### Disconnecting from WeDo 2.0
 `hub.disconnect()`
+
+### Further and more detailed documentation can be found in [smarthub.py](https://github.com/jannopet/LEGO-WeDo-2.0-Python-SDK/blob/master/wedo2/smarthub.py) file
